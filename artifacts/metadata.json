@@ -1,0 +1,35 @@
+{
+    "project_title": "Web-Based Liver Disease Prediction System Based on Laboratory Results Using Random Forest and Streamlit",
+    "model": "Random Forest Classifier",
+    "target_user": "Medical users, laboratory staff, healthcare students, researchers",
+    "label_mapping": {
+        "1": "Liver Disease",
+        "0": "Non Liver Disease"
+    },
+    "base_features": [
+        "Age",
+        "Gender",
+        "Total_Bilirubin",
+        "Direct_Bilirubin",
+        "Alkaline_Phosphatase",
+        "SGPT",
+        "SGOT",
+        "Total_Proteins",
+        "Albumin",
+        "AG_Ratio"
+    ],
+    "engineered_features": [
+        "Bilirubin_Ratio",
+        "AST_ALT_Ratio",
+        "Enzyme_Total",
+        "Globulin"
+    ],
+    "best_params": {
+        "model__n_estimators": 200,
+        "model__min_samples_split": 5,
+        "model__min_samples_leaf": 1,
+        "model__max_features": "sqrt",
+        "model__max_depth": 30,
+        "model__class_weight": "balanced"
+    }
+}

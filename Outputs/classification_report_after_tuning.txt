@@ -1,0 +1,8 @@
+                   precision    recall  f1-score   support
+
+Non Liver Disease       0.99      0.99      0.99      1112
+    Liver Disease       0.99      1.00      1.00      2762
+
+         accuracy                           0.99      3874
+        macro avg       0.99      0.99      0.99      3874
+     weighted avg       0.99      0.99      0.99      3874
