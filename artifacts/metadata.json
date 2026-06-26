@@ -4,7 +4,7 @@
     "target_user": "Medical users, laboratory staff, healthcare students, researchers",
     "label_mapping": {
         "1": "Liver Disease",
-        "0": "Non Liver Disease"
+        "2": "Non Liver Disease"
     },
     "base_features": [
         "Age",
@@ -31,5 +31,10 @@
         "model__max_features": "sqrt",
         "model__max_depth": 30,
         "model__class_weight": "balanced"
-    }
+    },
+    "accuracy": 0.9899,
+    "classes": [
+        1,
+        2
+    ]
 }
